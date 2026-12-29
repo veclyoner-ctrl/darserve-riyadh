@@ -1,0 +1,6 @@
+{
+  "name": "DarServe Riyadh",
+  "description": "Verified international home services across Riyadh — AC repair, plumbing, electrical, home cleaning, deep cleaning, and 24/7 emergency dispatch with transparent SAR pricing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
